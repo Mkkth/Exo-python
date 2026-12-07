@@ -1,0 +1,35 @@
+{
+  "projet": "",
+  "date_generation": "",
+  "modules": [
+    {
+      "module_id": "",
+      "nom_module": "",
+      "bloc_figma_principal": "",
+      "actions": [
+        {
+          "id": "RG-01",
+          "nom_action": "Afficher l'historique de toutes les évolutions apportées à Sugeste, lors de chaque montée de version.",
+          "profils_autorises": "",
+          "prerequis": "",
+          "declencheur": "",
+          "regles_metier": "",
+          "actions_resultat": "",
+          "liaison_figma": "",
+          "flux_uml": ""
+        },
+        {
+          "id": "RG-02",
+          "nom_action": "Afficher le descriptif des dernières évolutions apportées à l'application Sugeste.",
+          "profils_autorises": "",
+          "prerequis": "",
+          "declencheur": "",
+          "regles_metier": "",
+          "actions_resultat": "",
+          "liaison_figma": "",
+          "flux_uml": ""
+        }
+      ]
+    }
+  ]
+}
