@@ -1,0 +1,35 @@
+{
+  "projet": "",
+  "date_generation": "",
+  "modules": [
+    {
+      "module_id": "",
+      "nom_module": "",
+      "bloc_figma_principal": "",
+      "actions": [
+        {
+          "id": "RG-01",
+          "nom_action": "Afficher l'historique de toutes les évolutions apportées à Sugeste, lors de chaque montée de version.",
+          "profils_autorises": "Tous les profils.",
+          "prerequis": "L'utilisateur doit être connecté à Sugeste",
+          "declencheur": "Le bouton 'changelog'",
+          "regles_metier": "(sans objet)",
+          "actions_resultat": "Lors du clic sur le bouton changelog, l'historique des évolutions doit se charger.",
+          "liaison_figma": "'/changeLog.tsx'",
+          "flux_uml": ""
+        },
+        {
+          "id": "RG-02",
+          "nom_action": "Afficher le descriptif des dernières évolutions apportées à l'application Sugeste.",
+          "profils_autorises": "tous les profils Sugeste.",
+          "prerequis": "Possible uniquement si l'utilisateur est connecté.",
+          "declencheur": "le bouton 'lastRelease'",
+          "regles_metier": "",
+          "actions_resultat": "Affichage d'une modale 'lastRelease' décrivant les dernières évolutions ajoutées à l'application.",
+          "liaison_figma": "",
+          "flux_uml": ""
+        }
+      ]
+    }
+  ]
+}
